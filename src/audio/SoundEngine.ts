@@ -490,8 +490,10 @@ export class SoundEngine {
       SoundEngine.playAudioDataUrl(custom.dataBase64, 1.0);
       return { isCustom: true, title: `Evento Custom: ${eventId}` };
     }
-    // Check if a built-in sound exists in /sounds/
-    const builtInPath = `/sounds/${eventId}.wav`;
+    // Check if a built-in sound exists in sounds/
+    const baseUrl = import.meta.env.BASE_URL || './';
+    const normalizedBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
+    const builtInPath = `${normalizedBase}sounds/${eventId}.wav`;
     SoundEngine.playAudioDataUrl(builtInPath, 1.0);
     return { isCustom: false, title: `Evento Original: ${eventId}` };
   }

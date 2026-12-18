@@ -1,11 +1,25 @@
+import fs from 'fs';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
-import {defineConfig} from 'vite';
+import {defineConfig, type Plugin} from 'vite';
+
+function stripAiStudioMediaPlugin(): Plugin {
+  return {
+    name: 'strip-aistudio-media',
+    closeBundle() {
+      const aistudioOut = path.resolve(__dirname, 'dist', 'assets', 'aistudio');
+      if (fs.existsSync(aistudioOut)) {
+        fs.rmSync(aistudioOut, { recursive: true, force: true });
+      }
+    },
+  };
+}
 
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss()],
+    base: process.env.VITE_BASE_PATH || './',
+    plugins: [react(), tailwindcss(), stripAiStudioMediaPlugin()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
