@@ -1,0 +1,190 @@
+{
+  "suiteVersion": "phase6-production-certification-1.0",
+  "seed": 12345,
+  "referenceFrameBudgetMs": 16.67,
+  "scenarios": {
+    "scenario1_idleWorld": {
+      "frameCpuMs": {
+        "samples": 300,
+        "avg": 0.033,
+        "p50": 0.03,
+        "p95": 0.047,
+        "p99": 0.081,
+        "max": 0.241
+      },
+      "maxProceduralBlockCallsPerFrame": 0,
+      "status": "PASS"
+    },
+    "scenario2_continuousStreaming": {
+      "stepTickMs": {
+        "samples": 247,
+        "avg": 0.139,
+        "p50": 0.013,
+        "p95": 1.029,
+        "p99": 1.507,
+        "max": 6.842
+      },
+      "maxObservedCachedChunks": 16,
+      "configuredCacheLimit": 16,
+      "activeGeometriesBeforeDispose": 45,
+      "disposedGeometriesDuringStream": 68,
+      "activeGeometriesAfterDispose": 0,
+      "status": "PASS"
+    },
+    "scenario3_highDensityGeneration": {
+      "workerGenMs": {
+        "samples": 3,
+        "avg": 204.507,
+        "p50": 202.99,
+        "p95": 410,
+        "p99": 410,
+        "max": 410
+      },
+      "workerMeshMs": {
+        "samples": 3,
+        "avg": 212.833,
+        "p50": 200.12,
+        "p95": 263.29,
+        "p99": 263.29,
+        "max": 263.29
+      },
+      "workerTotalMs": {
+        "samples": 3,
+        "avg": 417.34,
+        "p50": 403.11,
+        "p95": 673.29,
+        "p99": 673.29,
+        "max": 673.29
+      },
+      "greedyFaceReductionPct": 24.5,
+      "deterministicVerified": true,
+      "status": "PASS"
+    },
+    "scenario4_repeatedTerrainEditing": {
+      "fullMeshBaselineMs": 183.59,
+      "incrementalRemeshMs": {
+        "samples": 20,
+        "avg": 8.725,
+        "p50": 6.02,
+        "p95": 24.38,
+        "p99": 24.38,
+        "max": 24.38
+      },
+      "incrementalSpeedupFactor": 21.04,
+      "invalidatedChunksStats": {
+        "samples": 20,
+        "avg": 1,
+        "p50": 1,
+        "p95": 1,
+        "p99": 1,
+        "max": 1
+      },
+      "dirtySubChunksPerEditStats": {
+        "samples": 20,
+        "avg": 2.35,
+        "p50": 2,
+        "p95": 8,
+        "p99": 8,
+        "max": 8
+      },
+      "status": "PASS"
+    },
+    "scenario5_waterAndLavaSim": {
+      "fluidTickAndRebuildMs": {
+        "samples": 60,
+        "avg": 0.191,
+        "p50": 0.011,
+        "p95": 0.749,
+        "p99": 3.421,
+        "max": 3.421
+      },
+      "crossBorderPropagationVerified": true,
+      "spongeCleanupVerified": true,
+      "status": "PASS"
+    },
+    "scenario6_denseEntities": {
+      "totalEntities": 80,
+      "entityLogicalUpdateMs": {
+        "samples": 180,
+        "avg": 0.442,
+        "p50": 0.236,
+        "p95": 0.336,
+        "p99": 1.323,
+        "max": 32.378
+      },
+      "criticalEntityStride": 1,
+      "status": "PASS"
+    },
+    "scenario7_weatherAndShadows": {
+      "weatherFogRoofUpdateMs": {
+        "samples": 240,
+        "avg": 0.459,
+        "p50": 0.204,
+        "p95": 0.643,
+        "p99": 2.347,
+        "max": 43.622
+      },
+      "activeShadowCastersWithinRadius": 0,
+      "shadowRadiusMeters": 86,
+      "status": "PASS"
+    },
+    "scenario8_rapidRegionTransitions": {
+      "instantSwitchRealmMs": 1.655,
+      "zeroCrossRealmContamination": true,
+      "status": "PASS"
+    },
+    "scenario9_extendedSessionMemory": {
+      "stepsSimulated": 30,
+      "framesSimulated": 420,
+      "peakBufferMb": 0.109,
+      "finalBufferMbBeforeDispose": 0.109,
+      "postDisposeActiveGeometries": 0,
+      "postDisposeActiveBufferBytes": 0,
+      "status": "PASS"
+    },
+    "scenario10_combinedPeakStress": {
+      "stressCpuMs": {
+        "samples": 120,
+        "avg": 0.722,
+        "p50": 0.353,
+        "p95": 3.898,
+        "p99": 8.344,
+        "max": 8.805
+      },
+      "recoveryCpuMs": {
+        "samples": 60,
+        "avg": 0.009,
+        "p50": 0.009,
+        "p95": 0.016,
+        "p99": 0.027,
+        "max": 0.027
+      },
+      "queueDrainedToZero": true,
+      "status": "PASS"
+    },
+    "scenario11_workerFailureRecovery": {
+      "transientTaskErrorRecovered": true,
+      "workerOnErrorCrashRecovered": true,
+      "permanentFailureBoundedAtAttempts": 3,
+      "allWorkersIdleAfterRecovery": true,
+      "status": "PASS"
+    },
+    "scenario12_rapidEditsDuringPendingGen": {
+      "initialGenEditFollowUpVerified": true,
+      "rapidEditsCoalescedWithoutStaleUpload": true,
+      "finalChunkVersion": 4,
+      "cancelledTasks": 1,
+      "staleTasks": 1,
+      "status": "PASS"
+    },
+    "scenario13_adaptiveAndObservability": {
+      "isolatedSpikeIgnored": true,
+      "persistentDegradationAdapted": true,
+      "healthyRecoveryVerified": true,
+      "memoryPressureCacheReduction": "96 -> 62",
+      "diagnosticReportMetadataVerified": true,
+      "cleanDisableVerified": true,
+      "status": "PASS"
+    }
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "scenario1_worldEntry": {
+    "spawnCoords": {
+      "x": 0,
+      "y": 16,
+      "z": 0
+    },
+    "spawnSearchMs": 2.25,
+    "entityInitialSpawnMs": 14.58,
+    "workerTotalMs": {
+      "samples": 25,
+      "avg": 402.202,
+      "p50": 363.83,
+      "p95": 802.64,
+      "p99": 1071.35,
+      "max": 1071.35
+    },
+    "workerGenMs": {
+      "samples": 25,
+      "avg": 156.519,
+      "p50": 139.98,
+      "p95": 300.49,
+      "p99": 421.75,
+      "max": 421.75
+    },
+    "workerMeshMs": {
+      "samples": 25,
+      "avg": 245.682,
+      "p50": 228.56,
+      "p95": 502.14,
+      "p99": 649.61,
+      "max": 649.61
+    },
+    "mainThreadFinalizeChunkMs": {
+      "samples": 25,
+      "avg": 0.131,
+      "p50": 0.108,
+      "p95": 0.174,
+      "p99": 0.583,
+      "max": 0.583
+    },
+    "avgTrianglesPerLod1Chunk": 80472,
+    "avgSectionsPerLod1Chunk": 12.6,
+    "fullMeshesCreatedFor25Chunks": 25
+  },
+  "scenario2_steadyExploration": {
+    "cpuSimFrameMs": {
+      "samples": 600,
+      "avg": 0.207,
+      "p50": 0.168,
+      "p95": 0.317,
+      "p99": 0.827,
+      "max": 5.247
+    },
+    "playerControllerMs": {
+      "samples": 600,
+      "avg": 0.046,
+      "p50": 0.038,
+      "p95": 0.088,
+      "p99": 0.174,
+      "max": 1.074
+    },
+    "ambientSoundScanSpikeMs": {
+      "samples": 600,
+      "avg": 0.032,
+      "p50": 0.027,
+      "p95": 0.063,
+      "p99": 0.154,
+      "max": 0.646
+    },
+    "placedTorchScanSpikeMs": {
+      "samples": 40,
+      "avg": 0.002,
+      "p50": 0.001,
+      "p95": 0.009,
+      "p99": 0.038,
+      "max": 0.038
+    },
+    "biomeFogUpdateMs": {
+      "samples": 600,
+      "avg": 0.01,
+      "p50": 0.004,
+      "p95": 0.043,
+      "p99": 0.068,
+      "max": 0.907
+    },
+    "frustumCullingMs": {
+      "samples": 600,
+      "avg": 0.148,
+      "p50": 0.122,
+      "p95": 0.198,
+      "p99": 0.732,
+      "max": 2.836
+    },
+    "activeChunksInRadius16": 797,
+    "visibleTerrainDrawCalls": 273,
+    "shadowCastingTerrainMeshes": 3,
+    "proceduralCounters": {
+      "avgTerrainHeightCallsPerFrame": 1.7,
+      "p95TerrainHeightCallsPerFrame": 4,
+      "maxTerrainHeightCallsPerFrame": 7,
+      "avgBlockTypeCallsPerFrame": 0,
+      "p95BlockTypeCallsPerFrame": 0,
+      "maxBlockTypeCallsPerFrame": 0,
+      "avgCaveCallsPerFrame": 0,
+      "maxCaveCallsPerFrame": 0,
+      "avgTreeCallsPerFrame": 0,
+      "maxTreeCallsPerFrame": 0
+    }
+  },
+  "scenario3_fastTraversalNewRegions": {
+    "cpuSimFrameMs": {
+      "samples": 600,
+      "avg": 0.125,
+      "p50": 0.052,
+      "p95": 0.209,
+      "p99": 0.779,
+      "max": 25.005
+    },
+    "playerControllerUncachedMs": {
+      "samples": 600,
+      "avg": 0.111,
+      "p50": 0.044,
+      "p95": 0.182,
+      "p99": 0.574,
+      "max": 24.999
+    },
+    "chunkAreaScanMs": {
+      "samples": 8,
+      "avg": 0.673,
+      "p50": 0.542,
+      "p95": 1.565,
+      "p99": 1.565,
+      "max": 1.565
+    },
+    "totalChunksDiscovered": 1500,
+    "proceduralCounters": {
+      "avgTerrainHeightCallsPerFrame": 3.7,
+      "p95TerrainHeightCallsPerFrame": 7,
+      "maxTerrainHeightCallsPerFrame": 10,
+      "avgBlockTypeCallsPerFrame": 3.7,
+      "p95BlockTypeCallsPerFrame": 9,
+      "maxBlockTypeCallsPerFrame": 9,
+      "avgCaveCallsPerFrame": 0.3,
+      "maxCaveCallsPerFrame": 5,
+      "avgTreeCallsPerFrame": 3.5,
+      "maxTreeCallsPerFrame": 9
+    }
+  },
+  "scenario4_denseVegetation": {
+    "forestChunkCoords": {
+      "cx": -30,
+      "cz": -24,
+      "treeDensity": 0.7818603656987054
+    },
+    "workerGreedyOnMs": {
+      "samples": 9,
+      "avg": 301.008,
+      "p50": 301.92,
+      "p95": 395.79,
+      "p99": 395.79,
+      "max": 395.79
+    },
+    "workerGreedyOffMs": {
+      "samples": 9,
+      "avg": 304.639,
+      "p50": 300.9,
+      "p95": 392,
+      "p99": 392,
+      "max": 392
+    },
+    "avgFacesGreedyOn": 50909,
+    "avgFacesGreedyOff": 69286,
+    "faceReductionPct": 26.5,
+    "mainThread10VoxelCanopyColumnQueryMs": {
+      "samples": 200,
+      "avg": 0.067,
+      "p50": 0.033,
+      "p95": 0.206,
+      "p99": 0.334,
+      "max": 0.879
+    }
+  },
+  "scenario5_manyEntities": {
+    "counts": {
+      "cattle": 10,
+      "poultry": 36,
+      "horses": 5,
+      "birds": 34,
+      "npcs": 24,
+      "totalEntities": 109
+    },
+    "sceneGraphImpact": {
+      "uninstancedThreeMeshes": 3032,
+      "shadowCastingEntitySubMeshes": 876,
+      "extraShadowPassDrawCalls": 876,
+      "totalEntityDrawCallsWithShadows": 3908,
+      "domHtmlOverlaysForNpcs": 24
+    },
+    "totalEntityAiAndPhysicsMs": {
+      "samples": 600,
+      "avg": 0.479,
+      "p50": 0.453,
+      "p95": 0.748,
+      "p99": 1.61,
+      "max": 25.581
+    },
+    "cattleUpdateMs": {
+      "samples": 600,
+      "avg": 0.053,
+      "p50": 0.048,
+      "p95": 0.071,
+      "p99": 0.17,
+      "max": 1.908
+    },
+    "poultryUpdateMs": {
+      "samples": 600,
+      "avg": 0.214,
+      "p50": 0.256,
+      "p95": 0.365,
+      "p99": 1.051,
+      "max": 1.65
+    },
+    "horseUpdateMs": {
+      "samples": 600,
+      "avg": 0.025,
+      "p50": 0.022,
+      "p95": 0.034,
+      "p99": 0.085,
+      "max": 0.43
+    },
+    "birdUpdateMs": {
+      "samples": 600,
+      "avg": 0.13,
+      "p50": 0.087,
+      "p95": 0.129,
+      "p99": 0.37,
+      "max": 25.126
+    },
+    "npcUpdateMs": {
+      "samples": 600,
+      "avg": 0.057,
+      "p50": 0.048,
+      "p95": 0.08,
+      "p99": 0.184,
+      "max": 1.178
+    },
+    "proceduralCounters": {
+      "avgTerrainHeightCallsPerFrame": 3.8,
+      "p95TerrainHeightCallsPerFrame": 8,
+      "maxTerrainHeightCallsPerFrame": 165,
+      "avgBlockTypeCallsPerFrame": 0,
+      "p95BlockTypeCallsPerFrame": 0,
+      "maxBlockTypeCallsPerFrame": 0,
+      "avgCaveCallsPerFrame": 0,
+      "maxCaveCallsPerFrame": 0,
+      "avgTreeCallsPerFrame": 0,
+      "maxTreeCallsPerFrame": 0
+    }
+  },
+  "scenario6_activeWaterAndLava": {
+    "activeWaterChunks": 4,
+    "totalActiveWaterVoxels": 212,
+    "activeLavaChunks": 2,
+    "totalActiveLavaVoxels": 636,
+    "waterSimTickMs": {
+      "samples": 120,
+      "avg": 0.185,
+      "p50": 0,
+      "p95": 1.364,
+      "p99": 1.689,
+      "max": 2.299
+    },
+    "lavaSimTickMs": {
+      "samples": 120,
+      "avg": 0.362,
+      "p50": 0,
+      "p95": 2.773,
+      "p99": 4.838,
+      "max": 20.449
+    },
+    "syncWaterMeshRebuildMs": {
+      "samples": 16,
+      "avg": 1.427,
+      "p50": 1.337,
+      "p95": 3.544,
+      "p99": 3.544,
+      "max": 3.544
+    },
+    "syncLavaMeshRebuildMs": {
+      "samples": 9,
+      "avg": 2.59,
+      "p50": 2.573,
+      "p95": 4.409,
+      "p99": 4.409,
+      "max": 4.409
+    },
+    "combinedFluidStepSpikeMs": {
+      "samples": 120,
+      "avg": 0.932,
+      "p50": 0,
+      "p95": 7.903,
+      "p99": 9.693,
+      "max": 27.414
+    },
+    "proceduralCounters": {
+      "avgTerrainHeightCallsPerFrame": 0.1,
+      "p95TerrainHeightCallsPerFrame": 0,
+      "maxTerrainHeightCallsPerFrame": 13,
+      "avgBlockTypeCallsPerFrame": 0,
+      "p95BlockTypeCallsPerFrame": 0,
+      "maxBlockTypeCallsPerFrame": 0,
+      "avgCaveCallsPerFrame": 0,
+      "maxCaveCallsPerFrame": 0,
+      "avgTreeCallsPerFrame": 0,
+      "maxTreeCallsPerFrame": 0
+    }
+  },
+  "scenario7_rainAndEnvironmentalEffects": {
+    "weatherUpdateMs": {
+      "samples": 600,
+      "avg": 0.032,
+      "p50": 0.005,
+      "p95": 0.209,
+      "p99": 0.36,
+      "max": 3.042
+    },
+    "globalClimateUpdateMs": {
+      "samples": 600,
+      "avg": 0.067,
+      "p50": 0.001,
+      "p95": 0.045,
+      "p99": 0.256,
+      "max": 27.971
+    },
+    "infernoMistUpdateMs": {
+      "samples": 600,
+      "avg": 0.02,
+      "p50": 0.002,
+      "p95": 0.059,
+      "p99": 0.359,
+      "max": 3.026
+    }
+  },
+  "scenario8_frequentBlockEdits": {
+    "dirtyChunksTriggeredPerEdit": {
+      "samples": 40,
+      "avg": 1.35,
+      "p50": 1,
+      "p95": 2,
+      "p99": 4,
+      "max": 4
+    },
+    "singleChunkRemeshWithModsMs": {
+      "samples": 40,
+      "avg": 409.665,
+      "p50": 408.544,
+      "p95": 443.773,
+      "p99": 455.91,
+      "max": 455.91
+    }
+  },
+  "scenario9_prolongedSessionMemory": {
+    "sampledChunks": 100,
+    "avgGeometryBufferKBPerChunk": 2286.3,
+    "heapUsedStartMB": 237.6,
+    "heapUsedEndMB": 116.3,
+    "heapDelta100ChunksMB": -121.2,
+    "projectedVRAMAndRAMAtRD16PlusCache420MB": 2732.8,
+    "chunkGenerationStabilityMs": {
+      "samples": 100,
+      "avg": 109.459,
+      "p50": 18.61,
+      "p95": 394.28,
+      "p99": 494.71,
+      "max": 494.71
+    }
+  }
+}
